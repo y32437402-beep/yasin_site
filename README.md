@@ -1,36 +1,53 @@
 # Yasin Chambary — Personal Website
 
-A personal website project intended to introduce my professional identity, showcase selected work, and provide a central place for visitors to find my online profiles.
+A React-based personal website project intended to bring a developer introduction, selected work, and public profile links into one place.
 
-## Project motivation
-The goal is to create an owned online home for my developer identity rather than relying only on third-party social platforms. The site can bring profile information, projects, and contact links together.
+![Personal website concept illustration](docs/screenshots/project-illustration.svg)
 
-## Need addressed
-A developer's work and public profiles can be spread across different services. A personal website provides one central destination to introduce the developer and connect visitors to relevant projects and profiles.
+## English
 
-## Planned content
-The exact final content and design are still subject to redesign. This repository represents a personal-site implementation and should not be treated as the final published portfolio.
-- Personal introduction
-- Developer profile and skills
-- Selected projects
+**Planned content**
+- Personal introduction and developer profile
+- Skills and selected projects
 - Links to public profiles
-- Responsive presentation
+- Responsive presentation with Persian and English typography
 
-## Technical approach
-The repository uses React and React Router for the interface and client-side navigation. It includes Space Grotesk and Vazirmatn font families for English and Persian text.
+**Technical overview**  
+Uses React and React Router for the interface and client-side navigation. Space Grotesk and Vazirmatn support English and Persian typography. The repository includes a static-site build and deployment workflow.
 
-## Development notes
-The current repository includes a React application and scripts for building and deploying a static site. The final design and feature list will be updated after the planned redesign.
+**Status:** The site is planned for redesign. The current implementation is not the final portfolio, so no live URL is presented as the finished site.
 
-## Technology stack
-React, JavaScript, React Router, CSS, Space Grotesk, Vazirmatn, and GitHub Pages deployment tooling.
+**Tech stack:** React · JavaScript · React Router · CSS · Space Grotesk · Vazirmatn · GitHub Pages tooling
 
-## Skills demonstrated
-React development, component-based UI construction, client-side routing, multilingual typography, and static-site build/deployment workflow.
+**Run locally**
+```bash
+npm install
+npm start
+```
+Build with `npm run build`.
 
-## Run locally
-Run npm install and npm start. Create a production build with npm run build.
+[GitHub repository](https://github.com/y32437402-beep/yasin_site)
 
-## Links
-- GitHub: https://github.com/y32437402-beep/yasin_site
-- Live website: not listed because the current site is planned for redesign.
+---
+
+## فارسی
+
+این مخزن مربوط به وب‌سایت شخصی **Yasin Chambary** است؛ فضایی برای معرفی، نمایش پروژه‌های منتخب و قراردادن راه‌های دسترسی به پروفایل‌های عمومی.
+
+**بخش‌های در نظر گرفته‌شده**
+- معرفی شخصی و پروفایل توسعه‌دهنده
+- مهارت‌ها و پروژه‌های منتخب
+- لینک پروفایل‌های عمومی
+- طراحی واکنش‌گرا با پشتیبانی از فارسی و انگلیسی
+
+**ساختار فنی**  
+رابط کاربری با React و React Router ساخته شده و فونت‌های Space Grotesk و Vazirmatn برای نمایش انگلیسی و فارسی در نظر گرفته شده‌اند.
+
+**وضعیت پروژه:** وب‌سایت در برنامهٔ بازطراحی قرار دارد؛ بنابراین نسخهٔ فعلی، نمونهٔ نهایی پورتفولیو نیست و لینک زنده‌ای به‌عنوان نسخهٔ نهایی معرفی نمی‌شود.
+
+**فناوری‌ها:** React · JavaScript · React Router · CSS · Space Grotesk · Vazirmatn
+
+**اجرای محلی**  
+دستورهای بالا را اجرا کنید. برای ساخت نسخهٔ نهایی از `npm run build` استفاده کنید.
+
+[مشاهدهٔ مخزن در GitHub](https://github.com/y32437402-beep/yasin_site)
